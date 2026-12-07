@@ -5,7 +5,7 @@ Sistem monitoring kondisi kamar tidur dan deteksi kenyamanan tidur berbasis **ES
 ---
 
 ## Skematik Wokwi (`diagram.json`)
-![SmartBedroom Wokwi Wiring Schematic](docs/wokwi-diagram.svg)
+![SmartBedroom Wokwi Circuit](docs/wokwi-circuit.png)
 
 ---
 
@@ -106,7 +106,7 @@ SmartBedroom/
 ├── libraries.txt                 # Daftar library Arduino/Wokwi
 ├── Spesifikasi Monitoring.pdf    # Dokumentasi ambang batas & perhitungan
 ├── docs/
-│   ├── wokwi-diagram.svg         # Diagram skematik hardware Wokwi
+│   ├── wokwi-circuit.png         # Foto rangkaian asli dari Wokwi Simulator
 │   ├── google_apps_script_gsheet.gs
 │   └── Rekap_Uji_Coba_SmartBedroom_5_Hari.csv
 └── mobile/                       # Aplikasi Remote Flutter (Android/iOS/Web)
