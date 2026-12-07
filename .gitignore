@@ -1,6 +1,7 @@
 # Firmware & IDE build outputs
 build/
 .vscode/
+Box/
 
 # Rust backend (hosted separately at hmznqwm/smartbedroom-backend)
 backend-rust/

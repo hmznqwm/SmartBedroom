@@ -4,15 +4,8 @@ Sistem monitoring kondisi kamar tidur dan deteksi kenyamanan tidur berbasis **ES
 
 ---
 
-## Pratinjau Sistem & Skematik Wokwi
-
-### Skematik Wiring Wokwi (`diagram.json`)
+## Skematik Wokwi (`diagram.json`)
 ![SmartBedroom Wokwi Wiring Schematic](docs/wokwi-diagram.svg)
-
-### Simulasi Kamar & Desain Enclosure 3D (`Box/renders/`)
-| Simulasi Penempatan Kamar | Desain Enclosure 3D |
-|---|---|
-| ![Simulasi Kamar](Box/renders/bedroom_simulation_japandi.png) | ![Enclosure Isometric](Box/renders/render_01_hero_isometric.png) |
 
 ---
 
@@ -116,8 +109,6 @@ SmartBedroom/
 │   ├── wokwi-diagram.svg         # Diagram skematik hardware Wokwi
 │   ├── google_apps_script_gsheet.gs
 │   └── Rekap_Uji_Coba_SmartBedroom_5_Hari.csv
-├── Box/                          # Desain enclosure 3D Blender & hasil render
-│   └── renders/
 └── mobile/                       # Aplikasi Remote Flutter (Android/iOS/Web)
     ├── lib/
     └── assets/logo/
