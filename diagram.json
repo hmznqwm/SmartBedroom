@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "author": "Antigravity",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard",
+      "id": "bb1",
+      "top": 280,
+      "left": -300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 290.4,
+      "left": -276.8,
+      "attrs": {}
+    },
+
+    { "type": "wokwi-dht22",             "id": "dht1",     "top": 30,  "left": -250, "attrs": { "temperature": "27", "humidity": "65" } },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir1",     "top": 30,  "left":  -20, "attrs": {} },
+    { "type": "wokwi-gas-sensor",        "id": "gas1",     "top": 30,  "left":  210, "attrs": {} },
+    { "type": "wokwi-slide-switch",      "id": "sound_sw", "top": 60,  "left":  440, "attrs": { "value": "1", "bounce": "0" } },
+
+    { "type": "wokwi-relay-module",      "id": "relay1",   "top": 580, "left":   40, "attrs": {} },
+
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 340,
+      "left": 145,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 322,
+      "left": 185,
+      "attrs": { "color": "cyan", "label": "Kipas / Relay D25" }
+    },
+
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 340,
+      "left": 245,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 322,
+      "left": 285,
+      "attrs": { "color": "yellow", "label": "Lampu LED D26" }
+    },
+
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 560,
+      "left": 250,
+      "attrs": { "volume": "1.0", "mode": "smooth" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "esp:5V",    "bb1:bp.1",  "red",   [ "v0" ] ],
+    [ "esp:GND.2", "bb1:bn.1",  "black", [ "v0" ] ],
+    [ "esp:3V3",   "bb1:tp.1",  "red",   [ "v0" ] ],
+    [ "esp:GND.1", "bb1:tn.1",  "black", [ "v0" ] ],
+
+    [ "bb1:bn.50", "bb1:tn.50", "black", [ "v0" ] ],
+
+    [ "dht1:VCC", "bb1:tp.22", "red",    [ "v0" ] ],
+    [ "dht1:GND", "bb1:tn.22", "black",  [ "v0" ] ],
+    [ "dht1:SDA", "esp:D4",    "green",  [ "v50", "h-40", "v190" ] ],
+
+    [ "pir1:VCC", "bb1:bp.28", "red",    [ "v0" ] ],
+    [ "pir1:GND", "bb1:bn.28", "black",  [ "v0" ] ],
+    [ "pir1:OUT", "esp:D13",   "yellow", [ "v60", "h-160", "v180" ] ],
+
+    [ "gas1:VCC",  "bb1:bp.35", "red",    [ "v0" ] ],
+    [ "gas1:GND",  "bb1:bn.35", "black",  [ "v0" ] ],
+    [ "gas1:AOUT", "esp:D34",   "orange", [ "v70", "h-390", "v170" ] ],
+
+    [ "sound_sw:1", "bb1:tp.46", "red",    [ "v0" ] ],
+    [ "sound_sw:2", "esp:D35",   "orange", [ "v80", "h-620", "v160" ] ],
+    [ "sound_sw:3", "bb1:tn.48", "black",  [ "v0" ] ],
+
+    [ "relay1:VCC", "bb1:bp.38", "red",    [ "v0" ] ],
+    [ "relay1:GND", "bb1:bn.38", "black",  [ "v0" ] ],
+    [ "relay1:IN",  "esp:D25",   "blue",   [ "v-60", "h-140", "v-200" ] ],
+    [ "relay1:COM", "bb1:bp.40", "red",    [ "v0" ] ],
+    [ "relay1:NO",  "bb1:18t.a", "purple", [ "v-50", "h-40", "v-180" ] ],
+
+    [ "r1:1",      "bb1:18t.c", "purple", [ "$bb" ] ],
+    [ "r1:2",      "bb1:20t.c", "purple", [ "$bb" ] ],
+    [ "led1:A",    "bb1:20t.a", "purple", [ "$bb" ] ],
+    [ "led1:C",    "bb1:22t.a", "black",  [ "$bb" ] ],
+    [ "bb1:22t.e", "bb1:tn.22", "black",  [ "v0" ] ],
+
+    [ "esp:D26",   "bb1:27t.a", "gold",   [ "v0" ] ],
+    [ "r2:1",      "bb1:27t.c", "gold",   [ "$bb" ] ],
+    [ "r2:2",      "bb1:29t.c", "gold",   [ "$bb" ] ],
+    [ "led2:A",    "bb1:29t.a", "gold",   [ "$bb" ] ],
+    [ "led2:C",    "bb1:31t.a", "black",  [ "$bb" ] ],
+    [ "bb1:31t.e", "bb1:tn.31", "black",  [ "v0" ] ],
+
+    [ "bz1:1", "bb1:tn.18", "black", [ "v0" ] ],
+    [ "bz1:2", "esp:D27",   "red",   [ "v-40", "h-80", "v-120" ] ]
+  ],
+  "dependencies": {}
+}

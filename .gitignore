@@ -1,0 +1,24 @@
+# Firmware & IDE build outputs
+build/
+.vscode/
+
+# Rust backend (hosted separately at hmznqwm/smartbedroom-backend)
+backend-rust/
+
+# Flutter build & tooling caches
+mobile/build/
+mobile/.dart_tool/
+mobile/.packages
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/android/.gradle/
+mobile/android/.cxx/
+mobile/android/local.properties
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+
+# Large / temporary report & Blender backup files
+*.blend1
+*.docx
+Laporan Proyek SmartBedroom*
+.env

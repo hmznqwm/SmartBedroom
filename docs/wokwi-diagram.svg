@@ -1,0 +1,70 @@
+<svg viewBox="0 0 1120 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1120" height="560" rx="16" fill="#0f172a"/>
+  <text x="40" y="48" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">SmartBedroom — Wokwi Hardware Wiring Schematic</text>
+  <text x="40" y="74" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">ESP32 DevKit V1 · DHT22 · PIR HC-SR501 · MQ-135 Gas · FC-04 Sound · Relay · LED · Buzzer</text>
+
+  <!-- Sensors (Left Column) -->
+  <rect x="40" y="110" width="250" height="82" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="60" y="142" fill="#4ade80" font-family="monospace" font-size="13" font-weight="700">DHT22 (wokwi-dht22)</text>
+  <text x="60" y="164" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Suhu &amp; Kelembapan · 3.3V</text>
+  <text x="60" y="180" fill="#94a3b8" font-family="monospace" font-size="11">SDA → GPIO 4 (D4)</text>
+
+  <rect x="40" y="212" width="250" height="82" rx="10" fill="#1e293b" stroke="#eab308" stroke-width="1.5"/>
+  <text x="60" y="244" fill="#facc15" font-family="monospace" font-size="13" font-weight="700">PIR HC-SR501</text>
+  <text x="60" y="266" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Deteksi Gerakan Tidur · 5V</text>
+  <text x="60" y="282" fill="#94a3b8" font-family="monospace" font-size="11">OUT → GPIO 13 (D13)</text>
+
+  <rect x="40" y="314" width="250" height="82" rx="10" fill="#1e293b" stroke="#f97316" stroke-width="1.5"/>
+  <text x="60" y="346" fill="#fb923c" font-family="monospace" font-size="13" font-weight="700">MQ-135 (wokwi-gas-sensor)</text>
+  <text x="60" y="368" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Kualitas Udara / Gas · 5V</text>
+  <text x="60" y="384" fill="#94a3b8" font-family="monospace" font-size="11">AOUT → GPIO 34 (D34 ADC1)</text>
+
+  <rect x="40" y="416" width="250" height="82" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="60" y="448" fill="#fdba74" font-family="monospace" font-size="13" font-weight="700">FC-04 Sound Sensor</text>
+  <text x="60" y="470" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Kebisingan Kamar · 3.3V</text>
+  <text x="60" y="486" fill="#94a3b8" font-family="monospace" font-size="11">OUT → GPIO 35 (D35 ADC1)</text>
+
+  <!-- ESP32 Center -->
+  <rect x="425" y="150" width="270" height="310" rx="14" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+  <text x="560" y="192" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">ESP32 DevKit V1</text>
+  <text x="560" y="214" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="12">wokwi-esp32-devkit-v1</text>
+
+  <line x1="450" y1="236" x2="670" y2="236" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="450" y="262" fill="#4ade80" font-family="monospace" font-size="12">D4  (GPIO 4)</text>
+  <text x="670" y="262" text-anchor="end" fill="#60a5fa" font-family="monospace" font-size="12">D25 (GPIO 25)</text>
+  <text x="450" y="294" fill="#facc15" font-family="monospace" font-size="12">D13 (GPIO 13)</text>
+  <text x="670" y="294" text-anchor="end" fill="#fde047" font-family="monospace" font-size="12">D26 (GPIO 26)</text>
+  <text x="450" y="326" fill="#fb923c" font-family="monospace" font-size="12">D34 (GPIO 34)</text>
+  <text x="670" y="326" text-anchor="end" fill="#f87171" font-family="monospace" font-size="12">D27 (GPIO 27)</text>
+  <text x="450" y="358" fill="#fdba74" font-family="monospace" font-size="12">D35 (GPIO 35)</text>
+
+  <rect x="455" y="388" width="210" height="48" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="560" y="409" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">WiFi · MQTT · HTTP REST</text>
+  <text x="560" y="426" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="11">Comfort Index 0–100</text>
+
+  <!-- Actuators (Right Column) -->
+  <rect x="830" y="150" width="250" height="92" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="850" y="182" fill="#60a5fa" font-family="monospace" font-size="13" font-weight="700">Relay Module + LED Cyan</text>
+  <text x="850" y="204" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Kontrol Kipas Pendingin · 5V</text>
+  <text x="850" y="222" fill="#94a3b8" font-family="monospace" font-size="11">IN ← GPIO 25 (D25) · 220Ω</text>
+
+  <rect x="830" y="264" width="250" height="92" rx="10" fill="#1e293b" stroke="#eab308" stroke-width="1.5"/>
+  <text x="850" y="296" fill="#fde047" font-family="monospace" font-size="13" font-weight="700">Lampu Kamar (LED Kuning)</text>
+  <text x="850" y="318" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Kontrol Lampu Tidur · 3.3V</text>
+  <text x="850" y="336" fill="#94a3b8" font-family="monospace" font-size="11">ANODE ← GPIO 26 (D26) · 220Ω</text>
+
+  <rect x="830" y="378" width="250" height="92" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="850" y="410" fill="#f87171" font-family="monospace" font-size="13" font-weight="700">Buzzer Alarm (wokwi-buzzer)</text>
+  <text x="850" y="432" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Peringatan Kondisi Kamar</text>
+  <text x="850" y="450" fill="#94a3b8" font-family="monospace" font-size="11">SIG ← GPIO 27 (D27)</text>
+
+  <!-- Wires -->
+  <path d="M290 151 H360 V258 H425" stroke="#22c55e" stroke-width="2.5"/>
+  <path d="M290 253 H345 V290 H425" stroke="#eab308" stroke-width="2.5"/>
+  <path d="M290 355 H360 V322 H425" stroke="#f97316" stroke-width="2.5"/>
+  <path d="M290 457 H375 V354 H425" stroke="#fb923c" stroke-width="2.5"/>
+
+  <path d="M695 258 H760 V196 H830" stroke="#3b82f6" stroke-width="2.5"/>
+  <path d="M695 290 H775 V310 H830" stroke="#eab308" stroke-width="2.5"/>
+  <path d="M695 322 H760 V424 H830" stroke="#ef4444" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,12 @@
+mobile/
+mobile/**
+build/
+build/**
+testLed/
+testLed/**
+.vscode/
+.vscode/**
+*.md
+diagram.json
+wokwi.toml
+libraries.txt
